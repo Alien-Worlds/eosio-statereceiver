@@ -1,6 +1,5 @@
 const WebSocket = require('ws');
 const { Serialize } = require('eosjs');
-const { TextDecoder, TextEncoder } = require('text-encoding');
 const zlib = require('zlib');
 
 class Connection {
@@ -77,13 +76,13 @@ class Connection {
     }
 
     serialize(type, value) {
-        const buffer = new Serialize.SerialBuffer({ textEncoder: new TextEncoder, textDecoder: new TextDecoder });
+        const buffer = new Serialize.SerialBuffer();
         Serialize.getType(this.types, type).serialize(buffer, value);
         return buffer.asUint8Array();
     }
 
     deserialize(type, array) {
-        const buffer = new Serialize.SerialBuffer({ textEncoder: new TextEncoder, textDecoder: new TextDecoder, array });
+        const buffer = new Serialize.SerialBuffer({ array });
         let result = Serialize.getType(this.types, type).deserialize(buffer, new Serialize.SerializerState({ bytesAsUint8Array: true }));
         if (buffer.readPos != array.length)
             throw new Error('oops: ' + type); // todo: remove check
