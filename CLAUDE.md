@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-`@eosdacio/eosio-statereceiver` — small CommonJS Node library (no build step, no transpile, no linter, no tests; `npm test` exits 1). Published to npm; consumers `require('@eosdacio/eosio-statereceiver')`. Only two source files: `connection.js` and `statereceiver.js` (the package `main`).
+`@alien-worlds/eosio-statereceiver` — small CommonJS Node library (no build step, no transpile, no linter, no tests; `npm test` exits 1). Published to public npm; consumers `require('@alien-worlds/eosio-statereceiver')`. Only two source files: `connection.js` and `statereceiver.js` (the package `main`).
+
+Renamed from `@eosdacio/eosio-statereceiver`, which is frozen at 1.1.1 and no longer publishable. Publishing needs `--registry=https://registry.npmjs.org/` — the project `.npmrc` points at GitHub Packages.
 
 There is no test harness. Verification means running against a real nodeos State History Plugin (SHiP) websocket endpoint from a consumer app.
 
