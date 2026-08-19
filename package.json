@@ -1,5 +1,5 @@
 {
-  "name": "@eosdacio/eosio-statereceiver",
+  "name": "@alien-worlds/eosio-statereceiver",
   "version": "1.1.2",
   "description": "State receiver module for connecting to the state history plugin",
   "main": "statereceiver.js",
@@ -13,14 +13,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/eosdac/eosio-statereceiver.git"
+    "url": "git://github.com/Alien-Worlds/eosio-statereceiver.git"
   },
   "author": "Michael Yeates",
   "license": "BSD",
   "bugs": {
-    "url": "https://github.com/eosdac/eosio-statereceiver/issues"
+    "url": "https://github.com/Alien-Worlds/eosio-statereceiver/issues"
   },
-  "homepage": "https://github.com/eosdac/eosio-statereceiver#readme",
+  "homepage": "https://github.com/Alien-Worlds/eosio-statereceiver#readme",
   "dependencies": {
     "eosjs": "^22.1.0",
     "ws": "^8.21.3"
